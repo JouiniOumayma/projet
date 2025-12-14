@@ -1,0 +1,26 @@
+{
+  "symbol": "MSFT",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125754",
+  "model_path": "trained_models\\lstm\\lstm_MSFT_20251214_125754.pt",
+  "metrics": {
+    "train_mae": 0.0038197877002206946,
+    "test_mae": 0.004485095560200869,
+    "train_mse": 3.807724640489155e-05,
+    "test_mse": 3.406949907972723e-05,
+    "train_rmse": 0.006170676332857813,
+    "test_rmse": 0.005836908349436988,
+    "train_r2_score": 0.08965955965503691,
+    "test_r2_score": -1.2180248006621128,
+    "train_direction_accuracy": 50.225370251126854,
+    "test_direction_accuracy": 50.70785070785071,
+    "training_time": 4.9135613441467285,
+    "train_samples": 3106,
+    "test_samples": 777,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:57:54.963507"
+}

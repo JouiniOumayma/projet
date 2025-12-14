@@ -1,0 +1,26 @@
+{
+  "symbol": "AAPL",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125754",
+  "model_path": "trained_models\\lstm\\lstm_AAPL_20251214_125754.pt",
+  "metrics": {
+    "train_mae": 0.0036171666598137395,
+    "test_mae": 0.004207295307249745,
+    "train_mse": 3.243840058984118e-05,
+    "test_mse": 2.858708307255429e-05,
+    "train_rmse": 0.005695471937411436,
+    "test_rmse": 0.005346688982216404,
+    "train_r2_score": -0.0703142023310066,
+    "test_r2_score": -0.9260250613523429,
+    "train_direction_accuracy": 50.4507405022537,
+    "test_direction_accuracy": 49.549549549549546,
+    "training_time": 4.877987623214722,
+    "train_samples": 3106,
+    "test_samples": 777,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:57:54.932304"
+}

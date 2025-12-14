@@ -1,0 +1,26 @@
+{
+  "symbol": "GOOGL",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125754",
+  "model_path": "trained_models\\lstm\\lstm_GOOGL_20251214_125754.pt",
+  "metrics": {
+    "train_mae": 0.003646471945709647,
+    "test_mae": 0.004913870494832395,
+    "train_mse": 3.989510377461477e-05,
+    "test_mse": 4.932598865804132e-05,
+    "train_rmse": 0.006316257101687262,
+    "test_rmse": 0.007023246304810996,
+    "train_r2_score": 0.0614076188205771,
+    "test_r2_score": -0.28529223838105544,
+    "train_direction_accuracy": 49.774484536082475,
+    "test_direction_accuracy": 47.361647361647364,
+    "training_time": 4.8640546798706055,
+    "train_samples": 3104,
+    "test_samples": 777,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:57:54.891072"
+}

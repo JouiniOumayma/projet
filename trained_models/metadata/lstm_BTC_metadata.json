@@ -1,0 +1,26 @@
+{
+  "symbol": "BTC",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125802",
+  "model_path": "trained_models\\lstm\\lstm_BTC_20251214_125802.pt",
+  "metrics": {
+    "train_mae": 0.0032161432184531396,
+    "test_mae": 0.003646445077635695,
+    "train_mse": 2.389059079279104e-05,
+    "test_mse": 3.716048539665011e-05,
+    "train_rmse": 0.004887800199761754,
+    "test_rmse": 0.006095940074890017,
+    "train_r2_score": -0.047635564168113875,
+    "test_r2_score": -0.10002837285588306,
+    "train_direction_accuracy": 50.982103884766474,
+    "test_direction_accuracy": 51.25072716695753,
+    "training_time": 7.855547189712524,
+    "train_samples": 6873,
+    "test_samples": 1719,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:58:02.795327"
+}

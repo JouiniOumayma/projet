@@ -1,0 +1,26 @@
+{
+  "symbol": "QQQ",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125806",
+  "model_path": "trained_models\\lstm\\lstm_QQQ_20251214_125806.pt",
+  "metrics": {
+    "train_mae": 0.003452001265235234,
+    "test_mae": 0.0036075320280156307,
+    "train_mse": 5.064623728605401e-05,
+    "test_mse": 2.0891208817094554e-05,
+    "train_rmse": 0.007116616983233959,
+    "test_rmse": 0.004570690190452045,
+    "train_r2_score": 0.4159892081906469,
+    "test_r2_score": -1.196689952890864,
+    "train_direction_accuracy": 51.35222150676111,
+    "test_direction_accuracy": 52.25225225225225,
+    "training_time": 3.7141776084899902,
+    "train_samples": 3106,
+    "test_samples": 777,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:58:06.511936"
+}

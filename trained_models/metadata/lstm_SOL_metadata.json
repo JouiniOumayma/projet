@@ -1,0 +1,26 @@
+{
+  "symbol": "SOL",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125810",
+  "model_path": "trained_models\\lstm\\lstm_SOL_20251214_125810.pt",
+  "metrics": {
+    "train_mae": 0.006699609325704632,
+    "test_mae": 0.006694655753912514,
+    "train_mse": 9.200102078059685e-05,
+    "test_mse": 9.085971410937743e-05,
+    "train_rmse": 0.009591716258344846,
+    "test_rmse": 0.009532036199541913,
+    "train_r2_score": -0.026107914344510208,
+    "test_r2_score": -0.12376742789413253,
+    "train_direction_accuracy": 50.16732140258985,
+    "test_direction_accuracy": 49.040139616055846,
+    "training_time": 8.147083520889282,
+    "train_samples": 6873,
+    "test_samples": 1719,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:58:10.946974"
+}

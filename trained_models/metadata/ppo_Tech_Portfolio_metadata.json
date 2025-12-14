@@ -1,0 +1,19 @@
+{
+  "portfolio_name": "Tech_Portfolio",
+  "model_type": "PPO",
+  "timestamp": "20251214_144552",
+  "model_path": "trained_models\\ppo\\ppo_Tech_Portfolio_20251214_144552.zip",
+  "metrics": {
+    "train_roi": 0.09034035528664262,
+    "test_roi": -7.569569753468386e-06,
+    "train_sharpe": 0.23665321284838495,
+    "test_sharpe": 0.0,
+    "test_win_rate": 0.0,
+    "test_max_drawdown": -0.0007569569753468386,
+    "training_time": 314.19826769828796,
+    "timesteps": 50000,
+    "mode": "production",
+    "eval_steps": 1
+  },
+  "trained_at": "2025-12-14T14:45:52.935263"
+}

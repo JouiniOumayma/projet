@@ -1,0 +1,26 @@
+{
+  "symbol": "SPY",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125810",
+  "model_path": "trained_models\\lstm\\lstm_SPY_20251214_125810.pt",
+  "metrics": {
+    "train_mae": 0.0022262936288894165,
+    "test_mae": 0.0023009991716965625,
+    "train_mse": 1.643489229635995e-05,
+    "test_mse": 1.0795326225705076e-05,
+    "train_rmse": 0.004053997076511027,
+    "test_rmse": 0.0032856241759679507,
+    "train_r2_score": -0.017855579826634438,
+    "test_r2_score": -1.0757672154668612,
+    "train_direction_accuracy": 50.7223113964687,
+    "test_direction_accuracy": 52.118100128369704,
+    "training_time": 3.718949317932129,
+    "train_samples": 3115,
+    "test_samples": 779,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:58:10.238598"
+}

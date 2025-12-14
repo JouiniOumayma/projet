@@ -1,0 +1,68 @@
+{
+  "training_date": "2025-12-14T14:55:22.977781",
+  "total_time": 5.275994777679443,
+  "models_trained": 10,
+  "results": [
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "AAPL",
+      "training_time": 1.7322723865509033
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "MSFT",
+      "training_time": 1.7940709590911865
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "GOOGL",
+      "training_time": 1.8040730953216553
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "NVDA",
+      "training_time": 1.7144403457641602
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "AMZN",
+      "training_time": 1.7980544567108154
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "META",
+      "training_time": 1.7592887878417969
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "TSLA",
+      "training_time": 1.7851402759552002
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "JPM",
+      "training_time": 1.7385802268981934
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "V",
+      "training_time": 0.07146286964416504
+    },
+    {
+      "status": "failed",
+      "reason": "ReduceLROnPlateau.__init__() got an unexpected keyword argument 'verbose'",
+      "symbol": "SPY",
+      "training_time": 0.06946015357971191
+    }
+  ],
+  "success_count": 0
+}

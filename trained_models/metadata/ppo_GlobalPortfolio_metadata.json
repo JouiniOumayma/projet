@@ -1,0 +1,19 @@
+{
+  "portfolio_name": "GlobalPortfolio",
+  "model_type": "PPO",
+  "timestamp": "20251214_144553",
+  "model_path": "trained_models\\ppo\\ppo_GlobalPortfolio_20251214_144553.zip",
+  "metrics": {
+    "train_roi": -0.2296597802555867,
+    "test_roi": 9.806466190439096e-05,
+    "train_sharpe": -0.4732453983181466,
+    "test_sharpe": 0.0,
+    "test_win_rate": 100.0,
+    "test_max_drawdown": 0.0,
+    "training_time": 314.46946597099304,
+    "timesteps": 50000,
+    "mode": "production",
+    "eval_steps": 1
+  },
+  "trained_at": "2025-12-14T14:45:53.197855"
+}

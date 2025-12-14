@@ -1,0 +1,26 @@
+{
+  "symbol": "NVDA",
+  "model_type": "LSTM",
+  "timestamp": "20251214_125754",
+  "model_path": "trained_models\\lstm\\lstm_NVDA_20251214_125754.pt",
+  "metrics": {
+    "train_mae": 0.006526421263420991,
+    "test_mae": 0.007236261727966968,
+    "train_mse": 0.000148772486877469,
+    "test_mse": 8.984082815926808e-05,
+    "train_rmse": 0.012197232754910805,
+    "test_rmse": 0.009478440175433303,
+    "train_r2_score": 0.41511221388409014,
+    "test_r2_score": -0.581480627968044,
+    "train_direction_accuracy": 50.80489375402447,
+    "test_direction_accuracy": 49.549549549549546,
+    "training_time": 4.882690191268921,
+    "train_samples": 3106,
+    "test_samples": 777,
+    "epochs": 20,
+    "input_size": 7,
+    "hidden_size": 32,
+    "num_layers": 2
+  },
+  "trained_at": "2025-12-14T12:57:54.898433"
+}
